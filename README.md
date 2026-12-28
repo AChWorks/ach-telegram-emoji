@@ -1,10 +1,16 @@
 # ACh Telegram Emoji
 
-A public workspace for designing, curating, generating, and eventually publishing **Telegram Custom Emoji and Sticker packs**.
+A public workspace for designing, curating, generating, and publishing **Telegram Custom Emoji and Sticker packs**.
 
 > مخزن پروژهٔ ACh برای ساخت و مدیریت پک‌های اختصاصی ایموجی و در آینده استیکر تلگرام. منابع و مراحل کار در همین مخزن نگهداری می‌شوند.
 
-**Status:** Foundation and offline tooling. **No Telegram pack has been published by this repository.**
+## Telegram pack credits
+
+The following notices apply to the Default, Fill and Line editions. Pack titles point here so recipients can find the sources and terms.
+
+- **ACh Solar** uses [Solar by 480 Design](https://www.figma.com/community/file/1166831539721848736), licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). [Vector source](https://github.com/iconify/icon-sets/blob/master/json/solar.json). ACh selected and mapped the icons, rendered them as 100 × 100 PNGs, changed colors and line weights, and redrew the dot-circle variant.
+- **ACh Phosphor** uses [Phosphor Icons](https://github.com/phosphor-icons/core), Copyright (c) 2023 Phosphor Icons. [Full MIT license and copyright notice](assets/sources/phosphor/LICENSE.phosphor.txt). [Vector source](https://github.com/iconify/icon-sets/blob/master/json/ph.json). ACh selected and mapped the icons, changed colors and line weights, and rendered 100 × 100 PNGs.
+- Each edition includes 180 family icons plus 11 ACh number badges (0–10) using DejaVu Sans Bold. Default is designed for Telegram text-color adaptation. Fill and Line use fixed colors. No endorsement by the original designers is implied.
 
 ![Three Phosphor-based styles, twelve demo icons](previews/phosphor-3-styles.png)
 
