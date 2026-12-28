@@ -31,6 +31,6 @@ Useful libraries for curating Telegram Custom Emoji and future Stickers. **Links
 - Confirm the license for the **specific collection/file**, not just the vendor's homepage.
 - Keep MIT/ISC/Apache notices and other applicable conditions; for CC BY 4.0 provide attribution, source link, license link and indicate changes.
 - Do not assume that “free download”, a search preview, or a paid plan automatically grants repackaging or sublicensing rights. Check terms before importing assets.
-- This project currently contains only Phosphor sample assets (plus links to other libraries); no Streamline/IconPark/Solar asset is included yet.
+- For the published families, see [pack credits](../README.md#telegram-pack-credits) and [source mappings](TELEGRAM-PACKS.md). The tracked Phosphor samples are renderer examples.
 
 For source-library licenses, rely on the upstream license texts at the time of actual import, as terms or catalogues may change.

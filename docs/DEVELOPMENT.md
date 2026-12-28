@@ -30,12 +30,12 @@ Do not label the generated output as an official Telegram-published set. Pixel/r
 
 The Telegram tool is a local CLI with an **external protected credential**. It reads a bot token from inherited **file descriptor 3**, not CLI flags, a checked-in file or the Python process environment. On AI Dev Server an authorized `service_access` credential can be injected through the protected `run_root_command` mechanism (with the existing credential reference); the operator enrolls a real BotFather-issued token through the Agent's private CLI, never in chat or Git. Do not generate substitute random tokens.
 
-Once a dedicated bot has been created and its token enrolled, open its private chat and send `/start` to designate the pack owner. Importing public sets itself does not require chat messages.
+For a new test bot with a separately enrolled token, open its private chat and send `/start` to designate the pack owner. Importing public sets itself does not require chat messages.
 
-The commands below represent CLI subcommands **after** the protected credential has been supplied on FD3:
+Set `APPROVED_SOURCE_SET` to an authorized source short name before importing. The commands below represent CLI subcommands **after** the protected credential has been supplied on FD3:
 
 ```bash
-python3 emoji_tool.py import-packs nikatel_static_by_nikatelshopbot nikatel_lines_by_nikatelapp TranslucentPack
+python3 emoji_tool.py import-packs "$APPROVED_SOURCE_SET"
 python3 emoji_tool.py list
 python3 emoji_tool.py drop 2,5,8
 python3 emoji_tool.py scan
@@ -50,11 +50,9 @@ python3 emoji_tool.py publish --slug AChIcons --title "ACh Custom Icons" --yes
 
 **Do not run the last command until a user has approved that exact public set.** Telegram requires bot-created short names to end in `_by_<bot_username>`. New/changed pack creation must be reconciled against `getStickerSet` after uncertain API responses before any retry. Existing `data/` state and `assets/imported/` downloads are excluded from the public Git repository.
 
-### Known validation gap
+### Scope of validation
 
-The CLI unit tests exercise fake API behavior and publishing deduplication, but **real Telegram publication has not yet been tested**, and source file-id reuse, `getUpdates` delivery with an active webhook, bot-ownership controls and user-facing rendering must be verified. Successful offline tests are not live integration evidence. Imported emoji may require a reupload path when the Telegram API refuses the direct file reference.
-
-The renderer and Telegram workbench are intentionally independent; extending the tool to upload newly generated PNGs is a future stage.
+[Published sets](TELEGRAM-PACKS.md) were created directly with Bot API uploads. The CLI uses fake-API tests. Its import, reuse of Telegram file IDs, webhook interaction and publication flows have no separate live acceptance evidence. The demo renderer does not rebuild the published collections.
 
 ## Types / formats
 

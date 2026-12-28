@@ -1,21 +1,23 @@
-# Candidate Telegram Custom Emoji packs
+# Published Telegram custom emoji
 
-The project owner stated that reuse and republication of the following three packs is permitted. This is a **reported permission**, not an independent record of the third-party rights; maintain source attribution where appropriate.
+[The catalogue](../packs.json) is the single machine-readable record. [README](../README.md) links to the live sets and credits. No private chat, account or credential data is needed for lookup.
 
-| Pack | Telegram link | Status |
-| --- | --- | --- |
-| Nikatel Static | https://t.me/addemoji/nikatel_static_by_nikatelshopbot | Source candidate; not yet fetched in a live API test |
-| Nikatel Lines | https://t.me/addemoji/nikatel_lines_by_nikatelapp | Source candidate; not yet fetched in a live API test |
-| Translucent Pack | https://t.me/addemoji/TranslucentPack | Source candidate; not yet fetched in a live API test |
+## Data contract
 
-## Intended workflow
+- `packs` is keyed by the short name before `_by_AChEmojiBot`. Use the exact `name` for Telegram API operations. Display titles include attribution where applicable and are not lookup keys.
+- `packs[pack].ids[icon]` is a decimal string for Telegram's `custom_emoji_id` or a button's `icon_custom_emoji_id`. Do not parse it as a JavaScript number. It is not a downloadable file ID.
+- `icons.shared` gives the one-based position and fallback emoji for the nine style packs. Keys match the original MingCute selection. Solar and Phosphor fields identify the closest source glyphs, not necessarily literal translations of the key. The last eleven positions are `number-1` through `number-10`, followed by `number-0`.
+- `icons.vpn` gives the separate positions, fallback emoji and sources for Hell Service VPN. Keys are case-sensitive, including `V2Ray`, `WireGuard` and `ایران`. Use position for ordering, not JSON object iteration. Fallback emoji can repeat.
+- Telegram applies contextual color only when `needs_repainting` is true. The catalogue records the static format and dimensions once at the root.
 
-1. Retrieve each **public** set with Telegram Bot API `getStickerSet` and preserve each `custom_emoji_id`, media type and upstream set name.
-2. Compare thumbnails, remove undesired icons, avoid duplicate items and verify set size and compatibility.
-3. Where Telegram accepts the source media `file_id`, reuse it. If that is rejected, fetch eligible original files with `getFile`, validate them and re-upload through a supported route.
-4. Verify the final selected list with the owner before any live publication.
-5. Record the published pack link(s) and source provenance in GitHub after successful verification.
+## Provenance
 
-A pack's public visibility is not itself a reuse license; the specific permission noted above applies only to these named sources.
+The style packs were built from SVG icon families and the ACh numeric badges. Use the [license notices](../README.md#telegram-pack-credits) and the [source guide](ICON-SOURCES.md) before adapting artwork. Default uses the filled silhouette, Fill uses semantic colors and Line uses outlines with a nominal 15% weight increase.
 
-Telegram deep links use `t.me/addemoji/<short_name>` for Custom Emoji packs and `t.me/addstickers/<short_name>` for ordinary Sticker packs.
+The VPN pack uses circular V2Ray and Trojan badges and rounded squares for L2TP, IPsec, VLESS, VMess, REALITY and Iran. A null source denotes an ACh design. Source links identify references, not redistribution permissions. Some third-party mark permissions remain unverified. This registry contains public identifiers and metadata only.
+
+## Verification and maintenance
+
+The snapshot date is in `verified_on`. The live check used the publishing bot's `getMe` and `getStickerSet` for every set. It compared the ordered IDs with the publication records and checked titles, dimensions, static type, fallback emoji and repainting. All IDs were distinct across the catalogue. Publication checks also resolved custom emoji IDs and compared downloaded images with source renders. These checks do not certify rendering on every Telegram client.
+
+After an approved change, read the set back, reconcile each position against the approved manifest and confirm the image before assigning its key. Compare the count and all IDs, including unchanged sets, before updating the snapshot. Keep private state outside Git. Preserve existing keys when artwork is unchanged. Update the README summary only if the counts, links or credits change. Reconcile uncertain requests before retrying. A documentation change does not authorize Telegram publication.
