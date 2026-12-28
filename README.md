@@ -6,6 +6,11 @@ A public workspace for designing, curating, generating, and publishing **Telegra
 
 ## Telegram pack credits
 
+| Published collection | Default | Fill | Line |
+| --- | --- | --- | --- |
+| ACh Solar | [Default](https://t.me/addemoji/AChSolarDefault_by_AChEmojiBot) | [Fill](https://t.me/addemoji/AChSolarFill_by_AChEmojiBot) | [Line](https://t.me/addemoji/AChSolarLine_by_AChEmojiBot) |
+| ACh Phosphor | [Default](https://t.me/addemoji/AChPhosphorDefault_by_AChEmojiBot) | [Fill](https://t.me/addemoji/AChPhosphorFill_by_AChEmojiBot) | [Line](https://t.me/addemoji/AChPhosphorLine_by_AChEmojiBot) |
+
 The following notices apply to the Default, Fill and Line editions. Pack titles point here so recipients can find the sources and terms.
 
 - **ACh Solar** uses [Solar by 480 Design](https://www.figma.com/community/file/1166831539721848736), licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). [Vector source](https://github.com/iconify/icon-sets/blob/master/json/solar.json). ACh selected and mapped the icons, rendered them as 100 × 100 PNGs, changed colors and line weights, and redrew the dot-circle variant.
@@ -20,7 +25,7 @@ The following notices apply to the Default, Fill and Line editions. Pack titles 
 - **Telegram references:** [candidate packs and links](docs/TELEGRAM-PACKS.md).
 - **Static icon renderer:** `render_icon_pack.py` converts Phosphor SVG icons to transparent Telegram-sized PNGs in three styles: `mono`, `color`, and `badge`.
 - **Sample assets:** 12 icons × 3 styles, plus cached upstream SVGs, manifest, preview and upstream MIT license in `assets/` and `previews/`.
-- **Telegram pack workbench (experimental):** `emoji_tool.py` can import emoji from public packs by short name, collect chosen emoji from an authorized bot chat, list/remove selections, archive original media, and prepare a new set via Bot API. **Real-account import/publish remains unverified.**
+- **Telegram pack workbench (experimental):** `emoji_tool.py` can import emoji from public packs by short name, collect chosen emoji from an authorized bot chat, list/remove selections, archive original media, and prepare a new set via Bot API. The published sets above were created separately via Bot API. They do not validate the import or publishing paths in this experimental tool.
 - **Offline tests:** `tests/test_emoji_tool.py`.
 
 ## Developer quick start
