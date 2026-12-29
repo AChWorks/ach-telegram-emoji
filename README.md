@@ -2,7 +2,7 @@
 
 **13 published packs · 2,333 custom emoji** · [Download the public ID catalogue](https://raw.githubusercontent.com/AChWorks/ach-telegram-emoji/main/packs.json) · [Schema and verification](docs/TELEGRAM-PACKS.md)
 
-فهرست مرجع [packs.json](packs.json) شامل نام، لینک و شناسه‌های هر ۱۳ پک است. برای استفاده در ربات، شناسه را به‌صورت رشته نگه دارید.
+[packs.json](packs.json) lists the names, links and custom emoji IDs for all 13 packs. When using these IDs in a bot, keep them as strings.
 
 | Family | Filled · text color | Filled · fixed colors | Line · fixed colors | Outline · text color |
 | --- | --- | --- | --- | --- |
