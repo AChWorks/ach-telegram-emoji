@@ -65,6 +65,8 @@ Read the current official [Telegram Bot API](https://core.telegram.org/bots/api)
 - Future real Bot API acceptance should use an intentionally separate test bot and must not make irreversible changes to production bots.
 - Follow repository scope and the owner's independent review/approval requirements for later substantive changes or releases.
 
+Use short, approved display titles without GitHub links. Keep credits separate. For existing packs follow the [title change procedure](TELEGRAM-PACKS.md#title-changes).
+
 ## Handling credentials
 
 This repository does not require or track a token, Telegram user ID, account username, credential reference, chat messages, or API payload logs. Store these only in the authorized protected runtime. The `.gitignore` excludes local selection state, downloaded private media, environment and virtualenv files.

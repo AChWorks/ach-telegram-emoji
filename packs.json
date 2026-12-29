@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-12-28",
+  "verified_on": "2026-12-30",
   "bot": "AChEmojiBot",
   "type": "custom_emoji",
   "format": "static",
@@ -613,7 +613,7 @@
       }
     },
     "AChSolarDefault": {
-      "title": "ACh Solar Default · github.com/AChWorks/ach-telegram-emoji",
+      "title": "ACh Solar Default",
       "name": "AChSolarDefault_by_AChEmojiBot",
       "url": "https://t.me/addemoji/AChSolarDefault_by_AChEmojiBot",
       "family": "Solar",
@@ -815,7 +815,7 @@
       }
     },
     "AChSolarFill": {
-      "title": "ACh Solar Fill · github.com/AChWorks/ach-telegram-emoji",
+      "title": "ACh Solar Fill",
       "name": "AChSolarFill_by_AChEmojiBot",
       "url": "https://t.me/addemoji/AChSolarFill_by_AChEmojiBot",
       "family": "Solar",
@@ -1017,7 +1017,7 @@
       }
     },
     "AChSolarLine": {
-      "title": "ACh Solar Line · github.com/AChWorks/ach-telegram-emoji",
+      "title": "ACh Solar Line",
       "name": "AChSolarLine_by_AChEmojiBot",
       "url": "https://t.me/addemoji/AChSolarLine_by_AChEmojiBot",
       "family": "Solar",
@@ -1219,7 +1219,7 @@
       }
     },
     "AChPhosphorDefault": {
-      "title": "ACh Phosphor Default · github.com/AChWorks/ach-telegram-emoji",
+      "title": "ACh Phosphor Default",
       "name": "AChPhosphorDefault_by_AChEmojiBot",
       "url": "https://t.me/addemoji/AChPhosphorDefault_by_AChEmojiBot",
       "family": "Phosphor",
@@ -1421,7 +1421,7 @@
       }
     },
     "AChPhosphorFill": {
-      "title": "ACh Phosphor Fill · github.com/AChWorks/ach-telegram-emoji",
+      "title": "ACh Phosphor Fill",
       "name": "AChPhosphorFill_by_AChEmojiBot",
       "url": "https://t.me/addemoji/AChPhosphorFill_by_AChEmojiBot",
       "family": "Phosphor",
@@ -1623,7 +1623,7 @@
       }
     },
     "AChPhosphorLine": {
-      "title": "ACh Phosphor Line · github.com/AChWorks/ach-telegram-emoji",
+      "title": "ACh Phosphor Line",
       "name": "AChPhosphorLine_by_AChEmojiBot",
       "url": "https://t.me/addemoji/AChPhosphorLine_by_AChEmojiBot",
       "family": "Phosphor",

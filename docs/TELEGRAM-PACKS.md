@@ -4,11 +4,15 @@
 
 ## Data contract
 
-- `packs` is keyed by the short name before `_by_AChEmojiBot`. Use the exact `name` for Telegram API operations. Display titles include attribution where applicable and are not lookup keys.
+- `packs` is keyed by the short name before `_by_AChEmojiBot`. Use the exact `name` for Telegram API operations. Display titles are short labels without GitHub links. Never use them as lookup keys.
 - `packs[pack].ids[icon]` is a decimal string for Telegram's `custom_emoji_id` or a button's `icon_custom_emoji_id`. Do not parse it as a JavaScript number. It is not a downloadable file ID.
 - `icons.shared` gives the one-based position and fallback emoji for the nine style packs. Keys match the original MingCute selection. Solar and Phosphor fields identify the closest source glyphs, not necessarily literal translations of the key. The last eleven positions are `number-1` through `number-10`, followed by `number-0`.
 - `icons.vpn` gives the separate positions, fallback emoji and sources for Hell Service VPN. Keys are case-sensitive, including `V2Ray`, `WireGuard` and `ایران`. Use position for ordering, not JSON object iteration. Fallback emoji can repeat.
 - Telegram applies contextual color only when `needs_repainting` is true. The catalogue records the static format and dimensions once at the root.
+
+## Title changes
+
+Keep the public credits and license notices accessible from the publishing bot’s About section and the README. Check both before removing any attribution link. For a title-only change, verify the bot and compare every live set against the catalogue first. Use `setStickerSetTitle` with the existing name and approved title only. Never recreate the set. Read back all sets, verifying titles, exact names, addemoji URLs and every ID in position order before updating titles and the verification date (Tehran time). On an uncertain result, read back before retrying.
 
 ## Provenance
 
