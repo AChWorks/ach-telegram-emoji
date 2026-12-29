@@ -300,6 +300,8 @@ def publish(bot, state, slug, title, confirmed, path=STATE_FILE):
         raise RuntimeError(f"Select 1 to {MAX_SET_SIZE} available emojis first.")
     if not 1 <= len(title) <= 64:
         raise RuntimeError("Telegram title must be 1..64 characters")
+    if re.search(r"(?<![\w-])github\.com\b", title, re.IGNORECASE):
+        raise RuntimeError("Keep GitHub links in credits, outside the pack title")
     name = pack_name(bot, slug)
     existing = get_pack_or_none(bot, name)
     if existing is not None:

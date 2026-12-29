@@ -4,6 +4,7 @@
 # SPDX-License-Identifier: MPL-2.0
 
 import copy
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -100,6 +101,22 @@ class EmojiToolTests(unittest.TestCase):
             tool.publish(bot, state, "AChIcons", "ACh Custom Icons", True, path)
             self.assertEqual(sum(x[0] == "createNewStickerSet" for x in bot.calls), 1)
             self.assertEqual(tool.load_state(path)["published"]["confirmed_count"], 1)
+
+    def test_github_credit_in_title_stops_before_api_call(self):
+        bot = FakeBot()
+        state = {"owner_id": 34, "items": [{}]}
+        for link in ("github.com/AChWorks", "https://GitHub.com/AChWorks"):
+            with self.assertRaisesRegex(RuntimeError, "GitHub"):
+                tool.publish(bot, state, "AChIcons", "ACh Icons · " + link, True)
+        self.assertEqual(bot.calls, [])
+
+    def test_catalogue_display_titles(self):
+        packs = json.loads((tool.ROOT / "packs.json").read_text(encoding="utf-8"))["packs"]
+        for family in ("", "Solar", "Phosphor"):
+            for style in ("Default", "Fill", "Line"):
+                title = " ".join(filter(None, ("ACh", family, style)))
+                self.assertEqual(packs[title.replace(" ", "")]["title"], title)
+        self.assertEqual(packs["HellServiceVPN"]["title"], "Hell Service VPN")
 
     def test_publish_requires_yes(self):
         bot = FakeBot()
