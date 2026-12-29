@@ -6,7 +6,7 @@
 
 - `packs` is keyed by the short name before `_by_AChEmojiBot`. Use the exact `name` for Telegram API operations. Display titles are short labels without GitHub links. Never use them as lookup keys.
 - `packs[pack].ids[icon]` is a decimal string for Telegram's `custom_emoji_id` or a button's `icon_custom_emoji_id`. Do not parse it as a JavaScript number. It is not a downloadable file ID.
-- `icons.shared` gives the one-based position and fallback emoji for the nine style packs. Keys match the original MingCute selection. Solar and Phosphor fields identify the closest source glyphs, not necessarily literal translations of the key. The last eleven positions are `number-1` through `number-10`, followed by `number-0`.
+- `icons.shared` gives the one-based position and fallback emoji for the twelve style packs. Keys match the original MingCute selection. Solar and Phosphor fields identify the closest source glyphs, not necessarily literal translations of the key. The last eleven positions are `number-1` through `number-10`, followed by `number-0`.
 - `icons.vpn` gives the separate positions, fallback emoji and sources for Hell Service VPN. Keys are case-sensitive, including `V2Ray`, `WireGuard` and `ایران`. Use position for ordering, not JSON object iteration. Fallback emoji can repeat.
 - Telegram applies contextual color only when `needs_repainting` is true. The catalogue records the static format and dimensions once at the root.
 
@@ -16,7 +16,7 @@ Keep the public credits and license notices accessible from the publishing bot�
 
 ## Provenance
 
-The style packs were built from SVG icon families and the ACh numeric badges. Use the [license notices](../README.md#telegram-pack-credits) and the [source guide](ICON-SOURCES.md) before adapting artwork. Default uses the filled silhouette, Fill uses semantic colors and Line uses outlines with a nominal 15% weight increase.
+The style packs were built from SVG icon families and the ACh numeric badges. Use the [license notices](../README.md#telegram-pack-credits) and the [source guide](ICON-SOURCES.md) before adapting artwork. Default uses the filled silhouette, Fill uses semantic colors and Line uses outlines with a nominal 15% weight increase. Outline preserves the exact alpha mask of each corresponding Line image and replaces its fixed colors with white for Telegram contextual recoloring (`needs_repainting=true`).
 
 The VPN pack uses circular V2Ray and Trojan badges and rounded squares for L2TP, IPsec, VLESS, VMess, REALITY and Iran. A null source denotes an ACh design. Source links identify references, not redistribution permissions. Some third-party mark permissions remain unverified. This registry contains public identifiers and metadata only.
 

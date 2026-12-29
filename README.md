@@ -1,16 +1,16 @@
 # ACh Telegram Emoji
 
-**10 published packs · 1,760 custom emoji** · [Download the public ID catalogue](https://raw.githubusercontent.com/AChWorks/ach-telegram-emoji/main/packs.json) · [Schema and verification](docs/TELEGRAM-PACKS.md)
+**13 published packs · 2,333 custom emoji** · [Download the public ID catalogue](https://raw.githubusercontent.com/AChWorks/ach-telegram-emoji/main/packs.json) · [Schema and verification](docs/TELEGRAM-PACKS.md)
 
-فهرست مرجع [packs.json](packs.json) شامل نام، لینک و شناسه‌های هر ده پک است. برای استفاده در ربات، شناسه را به‌صورت رشته نگه دارید.
+فهرست مرجع [packs.json](packs.json) شامل نام، لینک و شناسه‌های هر ۱۳ پک است. برای استفاده در ربات، شناسه را به‌صورت رشته نگه دارید.
 
-| Family | Text color | Fixed color | Outline |
-| --- | --- | --- | --- |
-| MingCute | [Default](https://t.me/addemoji/AChDefault_by_AChEmojiBot) | [Fill](https://t.me/addemoji/AChFill_by_AChEmojiBot) | [Line](https://t.me/addemoji/AChLine_by_AChEmojiBot) |
-| Solar | [Default](https://t.me/addemoji/AChSolarDefault_by_AChEmojiBot) | [Fill](https://t.me/addemoji/AChSolarFill_by_AChEmojiBot) | [Line](https://t.me/addemoji/AChSolarLine_by_AChEmojiBot) |
-| Phosphor | [Default](https://t.me/addemoji/AChPhosphorDefault_by_AChEmojiBot) | [Fill](https://t.me/addemoji/AChPhosphorFill_by_AChEmojiBot) | [Line](https://t.me/addemoji/AChPhosphorLine_by_AChEmojiBot) |
+| Family | Filled · text color | Filled · fixed colors | Line · fixed colors | Outline · text color |
+| --- | --- | --- | --- | --- |
+| MingCute | [Default](https://t.me/addemoji/AChDefault_by_AChEmojiBot) | [Fill](https://t.me/addemoji/AChFill_by_AChEmojiBot) | [Line](https://t.me/addemoji/AChLine_by_AChEmojiBot) | [Outline](https://t.me/addemoji/AChOutline_by_AChEmojiBot) |
+| Solar | [Default](https://t.me/addemoji/AChSolarDefault_by_AChEmojiBot) | [Fill](https://t.me/addemoji/AChSolarFill_by_AChEmojiBot) | [Line](https://t.me/addemoji/AChSolarLine_by_AChEmojiBot) | [Outline](https://t.me/addemoji/AChSolarOutline_by_AChEmojiBot) |
+| Phosphor | [Default](https://t.me/addemoji/AChPhosphorDefault_by_AChEmojiBot) | [Fill](https://t.me/addemoji/AChPhosphorFill_by_AChEmojiBot) | [Line](https://t.me/addemoji/AChPhosphorLine_by_AChEmojiBot) | [Outline](https://t.me/addemoji/AChPhosphorOutline_by_AChEmojiBot) |
 
-Each of these nine packs has 191 entries in the same order. [Hell Service VPN](https://t.me/addemoji/HellServiceVPN_by_AChEmojiBot) has 41 service, client and platform icons with its own keys.
+Each of these twelve packs has 191 entries in the same order. [Hell Service VPN](https://t.me/addemoji/HellServiceVPN_by_AChEmojiBot) has 41 service, client and platform icons with its own keys.
 
 ## Look up an emoji
 
@@ -26,7 +26,7 @@ vpn = packs["HellServiceVPN"]["ids"]["WireGuard"]
 
 ## Telegram pack credits
 
-- **ACh Default, Fill and Line** use [MingCute Design](https://github.com/Richard9394/MingCute) via [Iconify](https://github.com/iconify/icon-sets/blob/master/json/mingcute.json), under [Apache 2.0](https://github.com/Richard9394/MingCute/blob/main/LICENSE). ACh recolored and resized the icons and adjusted the line weight.
+- **ACh Default, Fill, Line and Outline** use [MingCute Design](https://github.com/Richard9394/MingCute) via [Iconify](https://github.com/iconify/icon-sets/blob/master/json/mingcute.json), under [Apache 2.0](https://github.com/Richard9394/MingCute/blob/main/LICENSE). ACh recolored and resized the icons and adjusted the line weight.
 - **ACh Solar** uses [Solar by 480 Design](https://www.figma.com/community/file/1166831539721848736), licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). [Vector source](https://github.com/iconify/icon-sets/blob/master/json/solar.json). ACh selected and mapped the icons, rendered them as 100 × 100 PNGs, changed colors and line weights, and redrew the dot-circle variant.
 - **ACh Phosphor** uses [Phosphor Icons](https://github.com/phosphor-icons/core), Copyright (c) 2023 Phosphor Icons. [Full MIT license and copyright notice](assets/sources/phosphor/LICENSE.phosphor.txt). [Vector source](https://github.com/iconify/icon-sets/blob/master/json/ph.json). ACh selected and mapped the icons, changed colors and line weights, and rendered 100 × 100 PNGs.
 - Each edition includes 180 family icons plus 11 ACh number badges (0–10) using DejaVu Sans Bold. Default is designed for Telegram text-color adaptation. Fill and Line use fixed colors. No endorsement by the original designers is implied.
